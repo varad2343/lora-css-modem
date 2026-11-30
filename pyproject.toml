@@ -1,0 +1,9 @@
+[project]
+name = "lora-css-modem"
+version = "0.1.0"
+description = "LoRa-like chirp spread spectrum modem simulator (not LoRaWAN compatible)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
