@@ -1,5 +1,7 @@
 # lora-css-modem
 
+![lora-css-modem technical overview](docs/figure.jpg)
+
 A chirp spread spectrum (CSS) modem simulator in Python/NumPy, modelled on the LoRa
 physical layer. It covers spreading factors 7–12 and includes preamble detection, timing
 and carrier-frequency-offset (CFO) estimation, Gray mapping, Hamming FEC with diagonal
